@@ -1,6 +1,6 @@
 # Passive Dogs v0.1.2-beta
 
-![Three calm dogs next to the name Passive Dogs](images/banner.png)
+![Three calm dogs in sunglasses next to the name Passive Dogs](images/banner.png)
 
 **No dog dies. No dog bites.**
 
