@@ -3,8 +3,7 @@
 **No dog dies. No dog bites.**
 
 Passive Dogs is a small mod for story mode. Dogs can't be killed
-and never attack, and that is meant to include the dogs of gangs.
-Nothing else in the game changes.
+and never attack, and that includes the dogs of gangs. Nothing else in the game changes.
 
 > **Beta:** 0.1.2 has only had a short test in the game. See
 > [What was tested](#what-was-tested). Back up your saves and your
@@ -132,18 +131,18 @@ Every update is checked against these lists on GitHub.
 
 ## What was tested
 
-In the game, version 0.1.2, Tequila 0.8.1, ViceHook 0.38.0, a short
-test. The log shows one dog, a guard dog:
+In the game, version 0.1.2, Tequila 0.8.1, ViceHook 0.38.0, confirmed
+by the player with a guard dog and gang dogs:
 
-- it can't be killed
-- its attacks are cancelled while the mod is on, and it walks off
+- they can't be killed
+- they don't attack while the mod is on
 - **F12** switches the mod without a stutter
 
 Not confirmed yet:
 
 - the walk for calm dogs. The game marks the tested dog as a mission
   dog, and `roam = 1` leaves those at their spot
-- gang dogs, police dogs and dogs in missions
+- police dogs and dogs in missions
 - other launchers and long play sessions
 
 ## Troubleshooting

@@ -10,8 +10,8 @@ Passive Dogs was created by **Whracing**.
 
 ## [0.1.2-beta] - 2026-12-29
 
-Passed its offline tests. Short test in the game with one guard
-dog: it can't be killed and its attacks are cancelled. The walk for
+Passed its offline tests. Confirmed in the game with a guard dog
+and gang dogs: they can't be killed and don't attack. The walk for
 calm dogs is not confirmed in the game yet.
 
 ### Added
