@@ -182,5 +182,8 @@ Passive Dogs was created by **Whracing**.
 |---|---|---|
 | [ViceHook](https://github.com/0x000NULL/vicehook) and its ViceLua, by **0x000NULL** | MIT | Loads and runs the mod, and its test tool runs our tests. Not bundled |
 
-Made with **Claude** (Anthropic) and **Muse** (Meta): Muse wrote the
-first versions of the script, Claude checked them and wrote 0.1.2.
+### Contributors
+
+- **Whracing**: creator, idea, in-game testing
+- **Claude** (Anthropic): 0.1.2, code review, offline tests, docs
+- **Muse** (Meta): the first versions of the script, publishing
