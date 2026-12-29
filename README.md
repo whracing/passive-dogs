@@ -1,5 +1,7 @@
 # Passive Dogs v0.1.2-beta
 
+![Three calm dogs next to the name Passive Dogs](images/banner.png)
+
 **No dog dies. No dog bites.**
 
 Passive Dogs is a small mod for story mode. Dogs can't be killed

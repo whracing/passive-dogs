@@ -7,3 +7,6 @@
 *.asi
 *.dll
 ViceHook.ini
+
+# The pictures of the mod itself
+!images/*.png
