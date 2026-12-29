@@ -1,0 +1,9 @@
+# Never commit logs, saves, screenshots, packages or ViceHook itself
+*.log
+*.sav
+*.png
+*.jpg
+*.zip
+*.asi
+*.dll
+ViceHook.ini

@@ -1,0 +1,3 @@
+fabe66bc1674f11ec7f260566679d3d8a7db22e529fa4dcaa8b80d6edfa5239a  scripts/passive-dogs/main.lua
+3a25a386f8114f4821590c232f20b3db05ee5c0c32e43e1db62d189b14492e44  scripts/passive-dogs/manifest.ini
+4f2bbc03877bfc040a9c5ef784438302e1e0c8d7a5f032ea8423baa776feee8e  scripts/passive-dogs/config.ini
